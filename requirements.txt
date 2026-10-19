@@ -1,0 +1,7 @@
+# Dependencias del notebook CEL-001 (sin versiones fijadas: el entorno de la ejecución original no está documentado)
+pandas
+numpy
+matplotlib
+# Ejecución del notebook desde la línea de comandos
+ipykernel
+nbconvert
