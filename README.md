@@ -1,5 +1,7 @@
 # CEL-001 · Procesamiento reproducible
 
+Publicado en el **Boletín Técnico N.° 1 del Colegio de Economistas de Lima** (2026). El artículo comienza en la página 22 del PDF. [Consultar el boletín en el Observatorio Económico del CEL](https://www.cel.org.pe/observatorioeconomicocel).
+
 **Ejecución presupuestaria de una muestra operativa de inversiones hospitalarias públicas en el Perú, 2021–2025**
 
 Jeancarlo Geldres Vásquez
